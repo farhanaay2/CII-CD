@@ -1,6 +1,6 @@
 <?php
 
-  echo "Praktek CII-CD menggunakan Github & Railway";
+  echo "Praktek CII-CD menggunakan Github & Railway nanuts";
 
 ?>
 
